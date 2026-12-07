@@ -15,6 +15,8 @@ This page is a summary. The code is in a private repository. **I'm happy to walk
 
 Kid-friendly explainer: [The Librarian Who Only Answers From the Book](https://claude.ai/artifact/GTKtCjqp5pQPgyGSokb2mD)
 
+![Old rules in the top 5 drop from 41% to 0%; held-out test results](images/results.png)
+
 ## Example
 
 > **Q:** Is section 1910.24 the rule for fixed industrial stairs?

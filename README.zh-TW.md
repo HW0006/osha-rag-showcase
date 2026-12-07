@@ -15,6 +15,8 @@
 
 給小朋友看的圖解（英文）：[The Librarian Who Only Answers From the Book](https://claude.ai/artifact/GTKtCjqp5pQPgyGSokb2mD)
 
+![舊規定出現在前五名從 41% 降到 0%；保留測試結果](images/results.png)
+
 ## 範例
 
 > **問：** 1910.24 是固定式工業樓梯的規定嗎？
